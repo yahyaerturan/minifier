@@ -1,0 +1,29 @@
+{
+  "name": "yahyaerturan/minifier",
+  "description": "HTML/JS/CSS minifier with template-awareness for PHP 8.4.",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": "^8.4",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "YahyaErturan\\Minifier\\": "src/Minifier/"
+    }
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^12.4.0",
+    "symfony/finder": "^7.3",
+    "friendsofphp/php-cs-fixer": "^3.89"
+  },
+  "scripts": {
+    "test": "phpunit"
+  },
+  "keywords": ["minify", "html", "css", "javascript", "template", "twig", "mustache"],
+  "homepage": "https://github.com/yahyaerturan/minifier",
+  "support": {
+    "issues": "https://github.com/yahyaerturan/minifier/issues"
+  },
+  "prefer-stable": true
+}

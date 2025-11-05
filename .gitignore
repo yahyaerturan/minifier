@@ -1,0 +1,28 @@
+# Composer / deps
+/vendor/
+composer.phar
+composer.lock
+
+# PHPUnit & coverage
+.phpunit.result.cache
+/coverage/
+
+# CS fixer cache
+.php_cs_fixer.cache
+.php_cs_fixer.dist.cache
+
+# IDEs & OS junk
+/.idea/
+/.vscode/
+/*.code-workspace
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+/build/
+/dist/
+/tmp/
+/*.log
+
+# Project-specific
+/x_llm_*

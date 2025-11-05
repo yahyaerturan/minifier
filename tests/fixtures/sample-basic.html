@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title> Sample {{ title }} </title>
+  <style>
+    :root { --gap: 16px ; }
+    .box { margin: calc( var(--gap) + 2px ) ; color: #333 ; }
+    /* comment to drop */
+  </style>
+</head>
+<body>
+  <!--! keep: important banner marker -->
+  <div class="box" style="padding: 8px 10px ; color : red ;">
+    Hello {{ name }} !
+    <button onclick=" // click
+ const fn = (e) => { e.preventDefault(); return \\n { ok: true }; }; fn(event); ">Click</button>
+  </div>
+  <script>
+    // line comment
+    /* block comment */
+    async function go(){
+      const r = await fetch('/api');
+      const x = await r.json();
+      return x // ASI sensitive
+    }
+  </script>
+</body>
+</html>

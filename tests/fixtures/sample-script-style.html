@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<head>
+  <style>
+    .a { color: #000; }
+    .b{font-weight:bold;}
+    /*! keep license */
+  </style>
+</head>
+<body>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Thing",
+      "name": "X"
+    }
+  </script>
+  <script type="module">
+    import x from './x.js';
+    const p = new Promise(res => res());
+    export default p;
+  </script>
+</body>
+</html>
